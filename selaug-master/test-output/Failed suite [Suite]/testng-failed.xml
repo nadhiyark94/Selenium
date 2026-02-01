@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite guice-stage="DEVELOPMENT" name="Failed suite [Failed suite [Suite]]">
+  <parameter name="url" value="http://leaftaps.com/opentaps"/>
+  <test thread-count="5" name="Test(failed)(failed)">
+    <classes>
+      <class name="pages.TC001">
+        <methods>
+          <include name="closeApp"/>
+          <include name="beforeSuite"/>
+          <include name="afterSuite"/>
+          <include name="setData"/>
+          <include name="login"/>
+          <include name="login"/>
+          <include name="beforeClass"/>
+        </methods>
+      </class> <!-- pages.TC001 -->
+    </classes>
+  </test> <!-- Test(failed)(failed) -->
+</suite> <!-- Failed suite [Failed suite [Suite]] -->

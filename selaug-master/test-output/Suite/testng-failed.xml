@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite thread-count="3" guice-stage="DEVELOPMENT" name="Failed suite [Suite]" parallel="classes">
+  <parameter name="password" value="crmsfa"/>
+  <parameter name="url" value="http://leaftaps.com/opentaps"/>
+  <parameter name="username" value="DemoSalesManager"/>
+  <test thread-count="3" name="Test(failed)" parallel="classes">
+    <classes>
+      <class name="wdMethods.DeleteLeads">
+        <methods>
+          <include name="closeApp"/>
+          <include name="beforeSuite"/>
+          <include name="afterSuite"/>
+          <include name="login"/>
+          <include name="setData"/>
+          <include name="beforeClass"/>
+          <include name="delete"/>
+        </methods>
+      </class> <!-- wdMethods.DeleteLeads -->
+      <class name="wdMethods.MergeLeadTcs">
+        <methods>
+          <include name="closeApp"/>
+          <include name="beforeSuite"/>
+          <include name="afterSuite"/>
+          <include name="login"/>
+          <include name="mergeLead"/>
+          <include name="setData"/>
+          <include name="beforeClass"/>
+        </methods>
+      </class> <!-- wdMethods.MergeLeadTcs -->
+      <class name="wdMethods.DuplicateLead">
+        <methods>
+          <include name="closeApp"/>
+          <include name="setData"/>
+          <include name="beforeSuite"/>
+          <include name="afterSuite"/>
+          <include name="login"/>
+          <include name="beforeClass"/>
+          <include name="duplicatelead"/>
+        </methods>
+      </class> <!-- wdMethods.DuplicateLead -->
+      <class name="wdMethods.CreateLead">
+        <methods>
+          <include name="closeApp"/>
+          <include name="createLead"/>
+          <include name="setData"/>
+          <include name="beforeSuite"/>
+          <include name="afterSuite"/>
+          <include name="login"/>
+          <include name="beforeClass"/>
+        </methods>
+      </class> <!-- wdMethods.CreateLead -->
+      <class name="wdMethods.EditLead">
+        <methods>
+          <include name="closeApp"/>
+          <include name="setData"/>
+          <include name="edit"/>
+          <include name="beforeSuite"/>
+          <include name="afterSuite"/>
+          <include name="login"/>
+          <include name="beforeClass"/>
+        </methods>
+      </class> <!-- wdMethods.EditLead -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
